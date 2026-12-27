@@ -1,10 +1,15 @@
+<p align="center"><img src="docs/assets/mechub-mark.svg" width="64" alt="mechub mark"></p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/core-axiom.svg">
+    <img src="docs/assets/core-axiom-light.svg" width="604" alt="Core axiom: Deterministic decides. The model explains. A human approves.">
+  </picture>
+</p>
+
 # .github
 
-```
-●───●
-     \        m e c h u b
-  ●───●───●   deterministic decides · the model explains · a human approves
-```
+> a mechub project — default community health files for fastrevmd-lab
 
 Default community health files for [`fastrevmd-lab`](https://github.com/fastrevmd-lab).
 GitHub applies the files here to any public repository under this account that
